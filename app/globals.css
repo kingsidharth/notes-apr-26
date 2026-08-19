@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#__next {
+  height: 100%;
+}
+
+body {
+  @apply bg-canvas text-slate-200 antialiased;
+}
+
+/* Rendered markdown preview styling */
+.prose-note {
+  @apply text-slate-200 leading-relaxed;
+}
+.prose-note h1 {
+  @apply text-2xl font-bold mt-6 mb-3 text-white;
+}
+.prose-note h2 {
+  @apply text-xl font-semibold mt-5 mb-2 text-white;
+}
+.prose-note h3 {
+  @apply text-lg font-semibold mt-4 mb-2 text-white;
+}
+.prose-note p {
+  @apply my-3;
+}
+.prose-note ul {
+  @apply list-disc pl-6 my-3 space-y-1;
+}
+.prose-note ol {
+  @apply list-decimal pl-6 my-3 space-y-1;
+}
+.prose-note a {
+  @apply text-accent underline underline-offset-2;
+}
+.prose-note blockquote {
+  @apply border-l-4 border-edge pl-4 italic text-slate-400 my-3;
+}
+.prose-note code {
+  @apply bg-panel border border-edge rounded px-1.5 py-0.5 text-sm text-accent;
+}
+.prose-note pre {
+  @apply bg-panel border border-edge rounded-lg p-4 overflow-x-auto my-3;
+}
+.prose-note pre code {
+  @apply bg-transparent border-0 p-0 text-slate-200;
+}
+.prose-note hr {
+  @apply border-edge my-6;
+}
+.prose-note table {
+  @apply w-full border-collapse my-3;
+}
+.prose-note th,
+.prose-note td {
+  @apply border border-edge px-3 py-1.5 text-left;
+}
